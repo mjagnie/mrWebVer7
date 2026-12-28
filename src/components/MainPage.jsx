@@ -48,6 +48,7 @@ export default function MainPage({
 
         <HeaderBlock
           menuRysavyImg={ui.menuRysavyImg}
+          menuRysavyPortraitImg={ui.menuRysavyPortraitImg}
           menuWritingsImg={ui.menuWritingsImg}
           menuArticlesImg={ui.menuArticlesImg}
           menuMusicImg={ui.menuMusicImg}

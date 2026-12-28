@@ -3,6 +3,7 @@ import bgMobileImg from "../assets/ui/main-page/background100.png";
 
 // Menu images (EN)
 import menuRysavyImgEn from "../assets/ui/main-page/menu/en/menu-rysavy.png";
+import menuRysavyPortraitImgEn from "../assets/ui/main-page/menu/en/menu-rysavy-portrait.png";
 import menuWritingsImgEn from "../assets/ui/main-page/menu/en/menu-writings.png";
 import menuArticlesImgEn from "../assets/ui/main-page/menu/en/menu-articles.png";
 import menuMusicImgEn from "../assets/ui/main-page/menu/en/menu-music.png";
@@ -94,6 +95,7 @@ export {
 export const menuImages = {
   en: {
     menuRysavyImg: menuRysavyImgEn,
+    menuRysavyPortraitImg: menuRysavyPortraitImgEn,
     menuWritingsImg: menuWritingsImgEn,
     menuArticlesImg: menuArticlesImgEn,
     menuMusicImg: menuMusicImgEn,

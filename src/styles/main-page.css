@@ -547,3 +547,101 @@
     height: 100%;
   }
 }
+
+/* ==========================================
+   ENGLISH — PORTRAIT LAYOUT
+   ========================================== */
+
+@media (orientation: portrait) {
+
+  .page.lang-en.mainPage {
+    position: relative;
+    height: 100dvh;
+
+    background-image: var(--bg-mobile);
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-color: #b7bfae;
+
+    overflow: hidden;
+  }
+
+  .lang-en .mainPageCanvas .headerBlock {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    transform: none;
+  }
+
+  .lang-en .mainPageCanvas .menuBtn {
+    bottom: auto;
+  }
+
+  /* Name */
+  .lang-en .menuImg--name {
+    width: 290px;
+    height: auto;
+  }
+
+  .lang-en .menuBtn--name {
+    left: 50%;
+    top: 85px;
+    transform: translateX(-50%);
+  }
+
+  /* Books */
+.lang-en .menuImg--writings {
+  height: 85px;
+}
+
+.lang-en .menuBtn--writings {
+  left: 150px;
+  top: 285px;
+}
+
+/* Film */
+.lang-en .menuImg--film {
+  height: 55px;
+}
+
+.lang-en .menuBtn--film {
+  left: 95px;
+  top: 340px;
+}
+
+/* Music */
+.lang-en .menuImg--music {
+  height: 45px;
+}
+
+.lang-en .menuBtn--music {
+  left: 195px;
+  top: 375px;
+}
+
+/* Articles */
+.lang-en .menuImg--articles {
+  height: 65px;
+}
+
+.lang-en .menuBtn--articles {
+  left: 70px;
+  top: 420px;
+}
+
+/* Contact */
+.lang-en .menuImg--contact {
+  height: 50px;
+}
+
+.lang-en .menuBtn--contact {
+  left: 155px;
+  top: 480px;
+}
+
+}

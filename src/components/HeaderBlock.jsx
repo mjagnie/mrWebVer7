@@ -1,6 +1,7 @@
 
 export default function HeaderBlock({
   menuRysavyImg,
+  menuRysavyPortraitImg,
   menuWritingsImg,
   menuArticlesImg,
   menuMusicImg,
@@ -18,17 +19,27 @@ export default function HeaderBlock({
     <div className="headerBlock">
 
       {/* Name / About */}
+      {/* Name / About */}
       <button
         className="menuBtn menuBtn--name"
         onClick={onOpenAbout}
         type="button"
         aria-label="About"
       >
-        <img
-          src={menuRysavyImg}
-          alt="About"
-          className="menuImg menuImg--name"
-        />
+        <picture>
+          {menuRysavyPortraitImg && (
+            <source
+              media="(orientation: portrait)"
+              srcSet={menuRysavyPortraitImg}
+            />
+          )}
+
+          <img
+            src={menuRysavyImg}
+            alt="About"
+            className="menuImg menuImg--name"
+          />
+        </picture>
       </button>
 
 
@@ -107,7 +118,7 @@ export default function HeaderBlock({
 
       </div>
 
-      
+
     </div>
   );
 }
