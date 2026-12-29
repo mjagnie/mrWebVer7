@@ -550,12 +550,18 @@
 }
 
 /* ==========================================
-   ENGLISH — PORTRAIT LAYOUT
+   PORTRAIT LAYOUT — ALL LANGUAGES
    ========================================== */
 
 @media (orientation: portrait) {
 
-  .page.lang-en.mainPage {
+  /* ========================================
+     SHARED PORTRAIT LAYOUT
+     ======================================== */
+
+  .page.lang-en.mainPage,
+  .page.lang-cs.mainPage,
+  .page.lang-ru.mainPage {
     position: relative;
     height: 100dvh;
 
@@ -568,7 +574,7 @@
     overflow: hidden;
   }
 
-  .lang-en .mainPageCanvas {
+  .mainPage .mainPageCanvas {
     display: block;
     position: absolute;
 
@@ -583,22 +589,21 @@
 
     background: transparent;
 
-
     overflow: hidden;
   }
 
-  .lang-en .mainPageCanvas .langBar {
+  .mainPage .mainPageCanvas .langBar {
     top: 10px;
     left: 10px;
     bottom: auto;
   }
 
-  .lang-en .mainPageCanvas .flagWrap {
+  .mainPage .mainPageCanvas .flagWrap {
     flex-direction: row;
     gap: 3px;
   }
 
-  .lang-en .mainPageCanvas .headerBlock {
+  .mainPage .mainPageCanvas .headerBlock {
     position: absolute;
     top: 0;
     left: 0;
@@ -609,9 +614,14 @@
     transform: none;
   }
 
-  .lang-en .mainPageCanvas .menuBtn {
+  .mainPage .mainPageCanvas .menuBtn {
     bottom: auto;
   }
+
+
+  /* ========================================
+     ENGLISH — PORTRAIT
+     ======================================== */
 
   /* Name */
   .lang-en .menuImg--name {
@@ -627,7 +637,7 @@
 
   /* Books */
   .lang-en .menuImg--writings {
-    height: 85px;
+    height: 90px;
   }
 
   .lang-en .menuBtn--writings {
@@ -673,6 +683,140 @@
   .lang-en .menuBtn--contact {
     left: 155px;
     top: 480px;
+  }
+
+
+  /* ========================================
+     CZECH — PORTRAIT
+     ======================================== */
+
+  /* Name */
+  .lang-cs .menuImg--name {
+    width: 290px;
+    height: auto;
+  }
+
+  .lang-cs .menuBtn--name {
+    left: 50%;
+    top: 85px;
+    transform: translateX(-50%);
+  }
+
+  /* Books */
+  .lang-cs .menuImg--writings {
+    height: 75px;
+  }
+
+  .lang-cs .menuBtn--writings {
+    left: 155px;
+    top: 285px;
+  }
+
+  /* Film */
+  .lang-cs .menuImg--film {
+    height: 55px;
+  }
+
+  .lang-cs .menuBtn--film {
+    left: 95px;
+    top: 340px;
+  }
+
+  /* Music */
+  .lang-cs .menuImg--music {
+    height: 51px;
+  }
+
+  .lang-cs .menuBtn--music {
+    left: 205px;
+    top: 375px;
+  }
+
+  /* Articles */
+  .lang-cs .menuImg--articles {
+    height: 75px;
+  }
+
+  .lang-cs .menuBtn--articles {
+    left: 70px;
+    top: 415px;
+  }
+
+  /* Contact */
+  .lang-cs .menuImg--contact {
+    height: 48px;
+  }
+
+  .lang-cs .menuBtn--contact {
+    left: 155px;
+    top: 480px;
+  }
+
+
+  /* ========================================
+     RUSSIAN — PORTRAIT
+     ======================================== */
+
+  /* Name */
+  .lang-ru .menuImg--name {
+    width: 290px;
+    height: auto;
+  }
+
+  .lang-ru .menuBtn--name {
+    left: 50%;
+    top: 85px;
+    transform: translateX(-50%);
+  }
+
+  /* Books */
+  .lang-ru .menuImg--writings {
+    height: 42px;
+  }
+
+  .lang-ru .menuBtn--writings {
+    left: 150px;
+    top: 285px;
+  }
+
+  /* Film */
+  .lang-ru .menuImg--film {
+    height: 50px;
+  }
+
+  .lang-ru .menuBtn--film {
+    left: 95px;
+    top: 340px;
+  }
+
+  /* Music */
+  .lang-ru .menuImg--music {
+    height: 50px;
+  }
+
+  .lang-ru .menuBtn--music {
+    left: 195px;
+    top: 385px;
+  }
+
+  /* Articles */
+  .lang-ru .menuImg--articles {
+    height: 43px;
+  }
+
+  .lang-ru .menuBtn--articles {
+    left: 70px;
+    top: 420px;
+  }
+
+  /* Contact */
+  .lang-ru .menuImg--contact {
+    height: 41px;
+  }
+
+  .lang-ru .menuBtn--contact {
+    left: 140px;
+    top: 470px;
   }
 
 }

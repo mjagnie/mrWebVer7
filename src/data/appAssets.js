@@ -12,6 +12,7 @@ import menuContactImgEn from "../assets/ui/main-page/menu/en/menu-contact.png";
 
 // Menu images (RU)
 import menuRysavyImgRu from "../assets/ui/main-page/menu/ru/menu-rysavy.png";
+import menuRysavyPortraitImgRu from "../assets/ui/main-page/menu/ru/menu-rysavy-portrait.png";
 import menuWritingsImgRu from "../assets/ui/main-page/menu/ru/menu-writings.png";
 import menuArticlesImgRu from "../assets/ui/main-page/menu/ru/menu-articles.png";
 import menuFilmImgRu from "../assets/ui/main-page/menu/ru/menu-film.png";
@@ -20,6 +21,7 @@ import menuContactImgRu from "../assets/ui/main-page/menu/ru/menu-contact.png";
 
 // Menu images (CS)
 import menuRysavyImgCs from "../assets/ui/main-page/menu/cs/menu-rysavy.png";
+import menuRysavyPortraitImgCs from "../assets/ui/main-page/menu/cs/menu-rysavy-portrait.png";
 import menuWritingsImgCs from "../assets/ui/main-page/menu/cs/menu-writings.png";
 import menuArticlesImgCs from "../assets/ui/main-page/menu/cs/menu-articles.png";
 import menuFilmImgCs from "../assets/ui/main-page/menu/cs/menu-film.png";
@@ -105,6 +107,7 @@ export const menuImages = {
 
   ru: {
     menuRysavyImg: menuRysavyImgRu,
+    menuRysavyPortraitImg: menuRysavyPortraitImgRu,
     menuWritingsImg: menuWritingsImgRu,
     menuArticlesImg: menuArticlesImgRu,
     menuMusicImg: menuMusicImgRu,
@@ -114,6 +117,7 @@ export const menuImages = {
 
   cs: {
     menuRysavyImg: menuRysavyImgCs,
+    menuRysavyPortraitImg: menuRysavyPortraitImgCs,
     menuWritingsImg: menuWritingsImgCs,
     menuArticlesImg: menuArticlesImgCs,
     menuMusicImg: menuMusicImgCs,
