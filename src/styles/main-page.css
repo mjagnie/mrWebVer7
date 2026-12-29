@@ -303,191 +303,23 @@
 
 
 
+/* ==========================================
+   SMALL PORTRAIT SCREENS
+   ========================================== */
 
-/* ==========================================================
-   RESPONSIVE MAIN PAGE
-   ========================================================== */
-
-/* Phones portrait*/
 @media (max-width: 600px) and (orientation: portrait) {
+
   .desktopAbout {
     display: none;
   }
 
   .page {
     background-image: var(--bg-mobile);
-
     background-size: 135% auto;
     background-position: center bottom;
   }
 
-  /* Force horizontal layout */
-  .langBar .flagWrap {
-    flex-direction: row;
-    gap: 3px;
-  }
-
-  .headerBlock {
-    left: -336px;
-    top: 150px;
-    transform: scale(1.2);
-    transform-origin: top left;
-  }
-
-  .langBar {
-    left: 10px;
-    top: 10px;
-  }
-
-  /* ENGLISH — MOBILE */
-  .lang-en .menuBtn--name {
-    left: 325px;
-    top: -75px;
-  }
-
-  .lang-en .menuBtn--film {
-    left: 355px;
-    top: 100px;
-  }
-
-  .lang-en .menuBtn--articles {
-    left: 337px;
-    top: 155px;
-  }
-
-  .lang-en .menuBtn--writings {
-    left: 400px;
-    top: 70px;
-  }
-
-  .lang-en .menuBtn--music {
-    left: 435px;
-    top: 125px;
-  }
-
-  .lang-en .menuImg--contact {
-    height: 35px;
-  }
-
-  .lang-en .menuBtn--contact {
-    left: 400px;
-    top: 195px;
-  }
-
-  /* Per-button sizing and position CZECH */
-  .lang-cs .menuImg--name {
-    width: 220px;
-    height: auto;
-  }
-
-  .lang-cs .menuBtn--name {
-    left: 325px;
-    top: -80px;
-  }
-
-  .lang-cs .menuImg--writings {
-    height: 49px;
-  }
-
-  .lang-cs .menuBtn--writings {
-    left: 410px;
-    top: 70px;
-  }
-
-  .lang-cs .menuImg--film {
-    height: 41px;
-  }
-
-  .lang-cs .menuBtn--film {
-    left: 350px;
-    top: 100px;
-  }
-
-  .lang-cs .menuImg--music {
-    height: 36px;
-  }
-
-  .lang-cs .menuBtn--music {
-    left: 430px;
-    top: 130px;
-  }
-
-  .lang-cs .menuImg--articles {
-    height: 52px;
-  }
-
-  .lang-cs .menuBtn--articles {
-    left: 335px;
-    top: 155px;
-  }
-
-  .lang-cs .menuImg--contact {
-    height: 35px;
-  }
-
-  .lang-cs .menuBtn--contact {
-    left: 393px;
-    top: 200px;
-  }
-
-  /* Per-button sizing and position RUSSIAN */
-  .lang-ru .menuImg--name {
-    width: 215px;
-    height: auto;
-  }
-
-  .lang-ru .menuBtn--name {
-    left: 330px;
-    top: -45px;
-  }
-
-  .lang-ru .menuImg--contact {
-    height: 26px;
-  }
-
-  .lang-ru .menuBtn--contact {
-    left: 425px;
-    top: -55px;
-  }
-
-  .lang-ru .menuImg--writings {
-    height: 29px;
-  }
-
-  .lang-ru .menuBtn--writings {
-    left: 345px;
-    top: 140px;
-  }
-
-  .lang-ru .menuImg--music {
-    height: 36px;
-  }
-
-  .lang-ru .menuBtn--music {
-    left: 369px;
-    top: 205px;
-  }
-
-  .lang-ru .menuImg--film {
-    height: 26px;
-  }
-
-  .lang-ru .menuBtn--film {
-    left: 430px;
-    top: 175px;
-  }
-
-  .lang-ru .menuImg--articles {
-    height: 29px;
-  }
-
-  .lang-ru .menuBtn--articles {
-    left: 415px;
-    top: 105px;
-  }
-
 }
-
 
 .mainPageCanvas {
   display: contents;
