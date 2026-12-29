@@ -15,11 +15,19 @@ export default function MainPage({
   onOpenContact,
 }) {
 
-  const calculateScale = () =>
-    Math.min(
-      window.innerWidth / 1536,
-      window.innerHeight / 742
+  const calculateScale = () => {
+    const isPortrait = window.matchMedia(
+      "(orientation: portrait)"
+    ).matches;
+
+    const referenceWidth = isPortrait ? 390 : 1536;
+    const referenceHeight = isPortrait ? 844 : 742;
+
+    return Math.min(
+      window.innerWidth / referenceWidth,
+      window.innerHeight / referenceHeight
     );
+  };
 
   const [canvasScale, setCanvasScale] = useState(calculateScale);
 

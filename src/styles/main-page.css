@@ -498,6 +498,7 @@
    ========================================== */
 
 @media (orientation: landscape) {
+
   .page.lang-en.mainPage,
   .page.lang-cs.mainPage,
   .page.lang-ru.mainPage {
@@ -567,6 +568,36 @@
     overflow: hidden;
   }
 
+  .lang-en .mainPageCanvas {
+    display: block;
+    position: absolute;
+
+    width: 390px;
+    height: 844px;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%) scale(var(--canvas-scale, 1));
+    transform-origin: center center;
+
+    background: transparent;
+
+
+    overflow: hidden;
+  }
+
+  .lang-en .mainPageCanvas .langBar {
+    top: 10px;
+    left: 10px;
+    bottom: auto;
+  }
+
+  .lang-en .mainPageCanvas .flagWrap {
+    flex-direction: row;
+    gap: 3px;
+  }
+
   .lang-en .mainPageCanvas .headerBlock {
     position: absolute;
     top: 0;
@@ -595,53 +626,53 @@
   }
 
   /* Books */
-.lang-en .menuImg--writings {
-  height: 85px;
-}
+  .lang-en .menuImg--writings {
+    height: 85px;
+  }
 
-.lang-en .menuBtn--writings {
-  left: 150px;
-  top: 285px;
-}
+  .lang-en .menuBtn--writings {
+    left: 150px;
+    top: 285px;
+  }
 
-/* Film */
-.lang-en .menuImg--film {
-  height: 55px;
-}
+  /* Film */
+  .lang-en .menuImg--film {
+    height: 55px;
+  }
 
-.lang-en .menuBtn--film {
-  left: 95px;
-  top: 340px;
-}
+  .lang-en .menuBtn--film {
+    left: 95px;
+    top: 340px;
+  }
 
-/* Music */
-.lang-en .menuImg--music {
-  height: 45px;
-}
+  /* Music */
+  .lang-en .menuImg--music {
+    height: 45px;
+  }
 
-.lang-en .menuBtn--music {
-  left: 195px;
-  top: 375px;
-}
+  .lang-en .menuBtn--music {
+    left: 195px;
+    top: 375px;
+  }
 
-/* Articles */
-.lang-en .menuImg--articles {
-  height: 65px;
-}
+  /* Articles */
+  .lang-en .menuImg--articles {
+    height: 65px;
+  }
 
-.lang-en .menuBtn--articles {
-  left: 70px;
-  top: 420px;
-}
+  .lang-en .menuBtn--articles {
+    left: 70px;
+    top: 420px;
+  }
 
-/* Contact */
-.lang-en .menuImg--contact {
-  height: 50px;
-}
+  /* Contact */
+  .lang-en .menuImg--contact {
+    height: 50px;
+  }
 
-.lang-en .menuBtn--contact {
-  left: 155px;
-  top: 480px;
-}
+  .lang-en .menuBtn--contact {
+    left: 155px;
+    top: 480px;
+  }
 
 }
