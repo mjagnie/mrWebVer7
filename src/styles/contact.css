@@ -63,25 +63,39 @@
 
 
 /* ==========================================================
-   MOBILE PORTRAIT
+   CONTACT — PORTRAIT LAYOUT
    ========================================================== */
 
-@media (max-width: 600px) and (orientation: portrait) {
+@media (orientation: portrait) {
 
-  /* Hide panel close button */
   .rightPanel--contact .closeBtn {
     display: none;
   }
 
+  .contactPanel {
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 15px;
+  }
+
   .contactPanelImg {
-    width: 210px;
+    width: 250px;
     max-width: 80%;
-    margin-top: -270px;
+
+    top: 0;
+    margin-top: 0;
+  }
+
+  .contactEmail {
+    top: 0;
+    max-width: 100%;
   }
 
   .contactEmailImg {
-  width: 300px;
-  max-width: 100%;
-  margin-top: -310px;
-}
+    width: 350px;
+    max-width: 100%;
+    margin-top: 0;
+  }
+
 }
