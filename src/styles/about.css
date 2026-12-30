@@ -249,3 +249,65 @@
     z-index: 1;
   }
 }
+
+  /* ==========================================================
+   ABOUT — RESPONSIVE LANDSCAPE
+   ========================================================== */
+
+@media (orientation: landscape) {
+
+  .panelContent.aboutPanel {
+  width: 65vw;
+  max-width: 1600px;
+  padding: 0 20px;
+  box-sizing: border-box;
+
+  font-size: clamp(14px, 1.107vw, 26px);
+}
+
+  .aboutPanel .panelTextWrap {
+    width: 100%;
+    max-width: none;
+  }
+
+  .aboutPanel .panelText {
+    font-size: inherit;
+    margin-bottom: 0.82em;
+  }
+
+  .aboutPanel .panelText strong {
+    font-size: 1.06em;
+  }
+
+  .aboutPanel .panelText--heading {
+    font-size: 1.18em;
+    margin: 1em 0 0.2em;
+  }
+
+  .aboutPanel .panelText--subheading {
+    font-size: 1em;
+  }
+
+  .aboutPanel .panelListItem {
+    font-size: 1em;
+  }
+
+  .aboutPanel .panelListItem strong {
+    font-size: 1em;
+  }
+
+  .aboutPanel .panelImgWrap {
+    width: 80ch;
+    max-width: 100%;
+    margin: 1.76em auto 24.7em;
+  }
+
+  .aboutPanel .panelImg {
+    width: 100%;
+    height: auto;
+  }
+
+  .rightPanel--about .closeBtn {
+    font-size: clamp(30px, 2.47vw, 58px);
+  }
+}
