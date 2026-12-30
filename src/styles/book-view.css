@@ -303,3 +303,110 @@
     z-index: 1;
   }
 }
+
+/* ==========================================================
+   BOOK DETAIL — RESPONSIVE LANDSCAPE
+   ========================================================== */
+
+@media (orientation: landscape) {
+
+  .bookView {
+    font-size: clamp(14px, 1.107vw, 28px);
+  }
+
+  .bookView .writingsContent {
+    padding:
+      clamp(30px, 12vh, 150px)
+      clamp(20px, 2.6vw, 67px)
+      40px
+      clamp(40px, 11.07vw, 283px);
+  }
+
+  /* Two-column layout */
+
+  .bookView .bookDetail {
+    grid-template-columns:
+      clamp(180px, 21.48vw, 550px)
+      minmax(0, 55ch);
+
+    gap: 0;
+  }
+
+  .bookView .bookDetailText {
+    width: 100%;
+    max-width: 55ch;
+    overflow-wrap: break-word;
+  }
+
+  /* Book cover */
+
+  .bookView .bookDetailCover img {
+    width: clamp(160px, 20.18vw, 517px);
+    max-width: 100%;
+    height: auto;
+
+    margin-top: -0.59em;
+    margin-bottom: 0.3em;
+  }
+
+  /* Typography */
+
+  .bookView .bookAuthor {
+    font-size: 1em;
+    margin-bottom: 0.47em;
+  }
+
+  .bookView .bookOtherAuthors {
+    font-size: 0.94em;
+    margin-top: -0.9em;
+    margin-bottom: 0.9em;
+  }
+
+  .bookView .bookTitle {
+    font-size: 1.65em;
+    margin-bottom: 0.54em;
+  }
+
+  .bookView .bookInfo {
+    font-size: 1em;
+    margin-bottom: 0.7em;
+    margin-top: -0.59em;
+  }
+
+  .bookView .bookDescription {
+    font-size: 1em;
+    margin-bottom: 0.88em;
+  }
+
+  .bookView .bookDetails {
+    font-size: 0.94em;
+  }
+
+  /* Reviews */
+
+  .bookView .bookReviewsInline {
+    margin-top: 1.56em;
+    font-size: 0.94em;
+  }
+
+  .bookView .bookReviewsInline strong {
+    font-size: 0.94em;
+  }
+
+  .bookView .reviewLogo {
+    height: clamp(20px, 1.63vw, 42px);
+    width: auto;
+  }
+
+  .bookView .patroniteLogo {
+    width: clamp(100px, 9.77vw, 250px);
+    height: auto;
+  }
+
+  /* Close button */
+
+  .rightPanel--bookView .closeBtn {
+    font-size: clamp(30px, 2.47vw, 58px);
+  }
+
+}

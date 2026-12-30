@@ -114,3 +114,33 @@
     line-height: 1.25;
   }
 }
+
+/* ==========================================================
+   WRITINGS — RESPONSIVE LANDSCAPE
+   ========================================================== */
+
+@media (orientation: landscape) {
+
+  .writings-panel {
+    width: clamp(400px, 50.8vw, 1300px);
+    max-width: 90%;
+    padding: clamp(30px, 12vh, 200px) 0 0;
+
+    transform: translateX(clamp(20px, 3.9vw, 100px));
+  }
+
+  .writing-item {
+    grid-template-columns: clamp(48px, 4.23vw, 110px) 1fr;
+    column-gap: 0;
+    margin-bottom: clamp(5px, 0.586vw, 15px);
+  }
+
+  .writing-year {
+    font-size: clamp(14px, 1.107vw, 28px);
+  }
+
+  .writing-link {
+    font-size: clamp(16px, 1.302vw, 34px);
+  }
+
+}
