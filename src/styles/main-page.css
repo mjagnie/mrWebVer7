@@ -652,3 +652,15 @@
   }
 
 }
+
+/* TEMPORARY — TEST PORTRAIT BACKGROUND */
+
+@media (orientation: portrait) {
+
+  .page:not(.mainPage),
+  .rightPanel,
+  .rightPanel .panelInner {
+    background: whitesmoke !important;
+  }
+
+}
