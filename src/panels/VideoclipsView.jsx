@@ -53,7 +53,7 @@ const VIDEOS = [
   },
 ];
 
-export default function VideoclipsView({ }) {
+export default function VideoclipsView() {
   return (
     <div className="videoclipsFullscreen">
     

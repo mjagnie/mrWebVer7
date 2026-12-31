@@ -112,3 +112,29 @@
     line-height: 1.25;
   }
 }
+
+/* ==========================================================
+   FILM LIST — RESPONSIVE LANDSCAPE
+   ========================================================== */
+
+@media (orientation: landscape) {
+
+  .films-panel {
+    width: min(51vw, 1300px);
+    padding: 12vh 0 40px;
+    transform: translateX(4vw);
+  }
+
+  .film-item {
+    grid-template-columns: clamp(50px, 4.23vw, 110px) minmax(0, 1fr);
+    margin-bottom: clamp(6px, 0.586vw, 15px);
+  }
+
+  .film-year {
+    font-size: clamp(14px, 1.107vw, 28px);
+  }
+
+  .film-link {
+    font-size: clamp(16px, 1.302vw, 34px);
+  }
+}

@@ -5,13 +5,18 @@
 
 .musicPanel {
   width: 100%;
-  min-height: 100vh;
+  min-height: 100dvh;
+  box-sizing: border-box;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
 
   display: flex;
   flex-direction: column;
   align-items: center;
 
-  padding-top: 60px;
+  padding-top: clamp(60px, 8vw, 220px);
 
   font-family:
     "MyFont",
@@ -24,8 +29,8 @@
 
 .musicBandLogo,
 .musicTwoColumns {
-  width: 40%;
-  max-width: 900px;
+  width: 50%;
+  max-width: none;
 }
 
 /* =========================================================
@@ -49,8 +54,8 @@
 
 .musicTwoColumns {
   display: grid;
-  grid-template-columns: 8fr 3fr;
-  column-gap: 20px;
+  grid-template-columns: 1fr max-content;
+  column-gap: clamp(20px, 1vw, 55px);
 }
 
 
@@ -64,7 +69,7 @@
 }
 
 .musicIntro {
-  font-size: 18px;
+  font-size: clamp(17px, 1.15vw, 36px);
   line-height: 1.6;
   font-weight: 600;
 }
@@ -77,9 +82,9 @@
 .musicSocials {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: clamp(15px, 1.2vw, 40px);
 
-  margin-top: 30px;
+  margin-top: clamp(25px, 1.8vw, 60px);
 }
 
 .musicSocials a {
@@ -88,8 +93,8 @@
 
 .musicSocials img {
   display: block;
-  width: 42px;
-  height: 42px;
+  width: clamp(36px, 2.5vw, 80px);
+  height: clamp(36px, 2.5vw, 80px);
   object-fit: contain;
 }
 
@@ -98,12 +103,12 @@
 }
 
 .musicSocials .musicSocialBandzone {
-  width: 145px;
+  width: clamp(120px, 8.5vw, 260px);
   height: auto;
 }
 
 .musicSocials .musicSocialVimeo {
-  width: 85px;
+  width: clamp(70px, 5vw, 150px);
   height: auto;
 }
 
@@ -117,11 +122,10 @@
   flex-direction: column;
   align-items: flex-start;
 
-  gap: 12px;
+  gap: clamp(12px, 0.8vw, 26px);
 }
 
 
-/* same style as Writings / Films */
 
 .musicTextLink {
   display: inline-block;
@@ -132,7 +136,7 @@
   border: none;
   background: transparent;
 
-  font-size: 20px;
+  font-size: clamp(19px, 1.3vw, 40px);
   font-weight: 600;
 
   font-family:
@@ -177,6 +181,46 @@
     background: transparent;
   }
 
+}
+
+/* =========================================================
+   RANDOM EXPLODING SCREWS
+   ========================================================= */
+
+.musicScrewDecorations {
+  display: none;
+}
+
+@media (min-width: 1024px) and (orientation: landscape) {
+
+  .musicScrewDecorations {
+    display: block;
+
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 0;
+  }
+
+  .musicExplodingScrew {
+    position: absolute;
+
+    display: block;
+    height: auto;
+    max-width: min(18vw, 65vh);
+
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .musicBandLogo,
+  .musicTwoColumns {
+    position: relative;
+    z-index: 1;
+  }
 }
 
 /* =========================================================
@@ -318,4 +362,94 @@
     position: relative;
     z-index: 1;
   }
+}
+
+
+/* =========================================================
+   MOBILE LANDSCAPE
+   ========================================================= */
+
+@media (max-width: 1023px) and (orientation: landscape) {
+
+  .musicPanel {
+    padding: 20px 0 25px;
+    min-height: 100dvh;
+    box-sizing: border-box;
+  }
+
+  .musicBandLogo,
+  .musicTwoColumns {
+    width: 80%;
+    max-width: none;
+  }
+
+  .musicBandLogo {
+  width: 55%;
+  margin: 0 auto 12px;
+}
+
+.musicBandLogo img {
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+  .musicTwoColumns {
+  width: 75%;
+  margin: 0 auto;
+
+  grid-template-columns: 8fr 3fr;
+  column-gap: 35px;
+}
+
+  .musicIntro {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .musicTextLink {
+    font-size: 16px;
+  }
+
+  .musicLinksColumn {
+    gap: 8px;
+  }
+
+  .musicSocials {
+    margin-top: 15px;
+    gap: 15px;
+  }
+
+  .musicSocials img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .musicSocials .musicSocialBandzone {
+    width: 100px;
+    height: auto;
+  }
+
+  .musicSocials .musicSocialVimeo {
+    width: 65px;
+    height: auto;
+  }
+}
+
+
+/* =========================================================
+   MUSIC MAIN PANEL — DESKTOP CONTENT
+   ========================================================= */
+
+@media (min-width: 1024px) and (orientation: landscape) {
+
+  .musicBandLogo {
+    width: 40%;
+  }
+
+  .musicTwoColumns {
+    width: 48%;
+    margin-left: 3vw;
+  }
+
 }

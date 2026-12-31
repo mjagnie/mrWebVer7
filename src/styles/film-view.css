@@ -4,14 +4,18 @@
 
 .filmDetail {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
 
   align-items: start;
 
-  max-width: 70ch;
+  width: 100%;
+  max-width: clamp(560px, 42vw, 1000px);
+
   margin: 0 auto;
-  padding-top: 5px;
+  padding: 10vh 20px 60px;
+
+  box-sizing: border-box;
 }
 
 
@@ -20,7 +24,7 @@
    ========================================================= */
 
 .filmDetail .panelTitle {
-  font-size: 28px;
+  font-size: clamp(26px, 1.5vw, 36px);
   text-align: left;
   margin-bottom: 0px;
 
@@ -41,8 +45,8 @@
 .filmDetail .panelText {
   margin-bottom: 15px;
 
-  font-size: 17px;
-  line-height: 1.4;
+  font-size: clamp(17px, 0.9vw, 21px);
+  line-height: 1.5;
   font-weight: bold;
 
   text-align: left;
@@ -201,4 +205,61 @@
   }
 
 
+}
+
+
+/* ==========================================================
+   MOBILE LANDSCAPE
+   ========================================================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  .films-panel {
+    width: min(680px, 100%);
+    padding: 20px 30px;
+    transform: none;
+  }
+
+  .film-item {
+    grid-template-columns: 55px minmax(0, 1fr);
+    column-gap: 12px;
+    margin-bottom: 6px;
+  }
+
+  .film-year {
+    font-size: 15px;
+  }
+
+  .film-link {
+    font-size: 17px;
+    line-height: 1.25;
+  }
+}
+
+
+/* ==========================================================
+   MOBILE LANDSCAPE
+   ========================================================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  .filmDetail {
+    max-width: 650px;
+    padding: 15px 20px 30px;
+    gap: 12px;
+  }
+
+  .filmDetail .panelTitle {
+    font-size: 23px;
+    margin: 0;
+  }
+
+  .filmDetail .panelText {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .filmWatchArrow {
+    font-size: 45px;
+  }
 }

@@ -6,6 +6,7 @@ import GalleryView from "./GalleryView";
 import VideoclipsView from "./VideoclipsView";
 
 import bouchaciSroubyLogoImg from "../assets/music/bouchaci-srouby-name1.png";
+import explodingScrewImg from "../assets/music/exploding-screw.png";
 
 import bandzoneImg from "../assets/music/logo/bandzone-logo.png";
 import fbImg from "../assets/music/logo/fb-logo.png";
@@ -15,6 +16,51 @@ import vimeoImg from "../assets/music/logo/vimeo-logo.png";
 import articlePageImg from "../assets/music/bs-a2.jpg";
 
 import bouchaciSroubyTextyPdf from "../assets/music/bouchaci-srouby-texty.pdf";
+
+function ExplodingScrews() {
+  const [screws] = useState(() => {
+    const random = (min, max) =>
+      Math.random() * (max - min) + min;
+
+    const zones = [
+      { x: [3, 18], y: [5, 25] },
+      { x: [3, 18], y: [35, 60] },
+      { x: [3, 18], y: [70, 95] },
+      { x: [82, 97], y: [5, 40] },
+      { x: [82, 97], y: [55, 95] },
+    ];
+
+    return zones.map((zone, index) => ({
+      id: index,
+      left: random(...zone.x),
+      top: random(...zone.y),
+      size: random(100, 300),
+      rotation: random(0, 360),
+      opacity: random(0.65, 1),
+    }));
+  });
+
+  return (
+    <div className="musicScrewDecorations" aria-hidden="true">
+      {screws.map((screw) => (
+        <img
+          key={screw.id}
+          src={explodingScrewImg}
+          alt=""
+          className="musicExplodingScrew"
+          style={{
+            left: `${screw.left}%`,
+            top: `${screw.top}%`,
+            width: `${screw.size}px`,
+            transform: `translate(-50%, -50%) rotate(${screw.rotation}deg)`,
+            opacity: screw.opacity,
+          }}
+        />
+      ))}
+    </div>
+  );
+}
+
 
 
 export default function MusicPanel() {
@@ -65,6 +111,8 @@ export default function MusicPanel() {
 
   return (
     <div className="musicPanel">
+
+      <ExplodingScrews />
 
       {/* BAND NAME — across both columns */}
       <div className="musicBandLogo">

@@ -10,10 +10,10 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 
-  width: clamp(780px, 95vh, 1150px);
+  width: clamp(780px, 105vh, 2500px);
   max-width: 100%;
   
-  margin: 40px auto 0;
+  margin: clamp(40px, 12vh, 150px) auto 0;
   gap: 0;
 }
 
@@ -166,5 +166,22 @@
     display: block;
     width: 100%;
     height: auto;
+  }
+}
+
+/* =========================================================
+   MOBILE LANDSCAPE — ALBUMS
+   ========================================================= */
+
+@media (max-width: 1023px) and (orientation: landscape) {
+
+  .musicAlbumsGrid {
+    grid-template-columns: repeat(3, 1fr);
+
+    width: 130vh;
+    max-width: 90%;
+
+    margin: 20px auto 0;
+    gap: 0;
   }
 }

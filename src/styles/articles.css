@@ -95,3 +95,37 @@
   }
 
 }
+
+/* ==========================================================
+   ARTICLES — RESPONSIVE LANDSCAPE
+   ========================================================== */
+
+@media (orientation: landscape) {
+
+  .articles-panel {
+    width: clamp(400px, 55vw, 1450px);
+    max-width: 90%;
+
+    padding: clamp(30px, 12vh, 200px) 0 40px;
+  }
+
+  .article-item {
+    grid-template-columns:
+      clamp(50px, 4.56vw, 117px)
+      minmax(0, 1fr);
+
+    column-gap: clamp(12px, 1.56vw, 40px);
+
+    margin-bottom: clamp(6px, 0.78vw, 20px);
+  }
+
+  .article-year {
+    font-size: clamp(14px, 1.107vw, 28px);
+  }
+
+  .article-link {
+    font-size: clamp(16px, 1.302vw, 34px);
+    overflow-wrap: break-word;
+  }
+
+}
