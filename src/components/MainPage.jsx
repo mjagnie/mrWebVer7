@@ -45,14 +45,15 @@ export default function MainPage({
 
   return (
     <>
+
+      <div className="langBar">
+        <FlagSwitcher lang={lang} />
+      </div>
+
       <div
         className="mainPageCanvas"
         style={{ "--canvas-scale": canvasScale }}
       >
-
-        <div className="langBar">
-          <FlagSwitcher lang={lang} />
-        </div>
 
         <HeaderBlock
           menuRysavyImg={ui.menuRysavyImg}

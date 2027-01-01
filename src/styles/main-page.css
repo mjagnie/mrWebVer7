@@ -21,8 +21,8 @@
 
 .langBar {
   position: absolute;
-  bottom: 5px;
-  left: 20px;
+  bottom: 10px;
+  left: 10px;
   z-index: 2999;
 }
 
@@ -424,13 +424,13 @@
     overflow: hidden;
   }
 
-  .mainPage .mainPageCanvas .langBar {
+  .mainPage .langBar {
     top: 10px;
     left: 10px;
     bottom: auto;
   }
 
-  .mainPage .mainPageCanvas .flagWrap {
+  .mainPage .langBar .flagWrap {
     flex-direction: row;
     gap: 3px;
   }
