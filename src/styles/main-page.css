@@ -148,12 +148,12 @@
 }
 
 .lang-cs .menuImg--writings {
-  height: 80px;
+  height: 75px;
 }
 
 .lang-cs .menuBtn--writings {
   left: 375px;
-  bottom: 80px;
+  bottom: 40px;
 }
 
 .lang-cs .menuImg--articles {
@@ -166,11 +166,11 @@
 }
 
 .lang-cs .menuImg--film {
-  height: 60px;
+  height: 55px;
 }
 
 .lang-cs .menuBtn--film {
-  left: 530px;
+  left: 540px;
   bottom: 25px;
 }
 
@@ -180,7 +180,7 @@
 
 .lang-cs .menuBtn--music {
   left: 825px;
-  bottom: 20px;
+  bottom: 35px;
 }
 
 
